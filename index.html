@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS Lambda Python Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div class="topline"><span class="dot"></span> AWS LAMBDA CALCULATOR</div>
+    <h1>Calculator</h1>
+    <p class="subtitle">Calculations powered by Python on AWS Lambda</p>
+    <section class="display" aria-live="polite">
+      <div id="expression">Ready</div>
+      <output id="result">0</output>
+    </section>
+    <div class="keys">
+      <button class="utility" data-action="clear">AC</button>
+      <button class="utility" data-action="delete">DEL</button>
+      <button class="operator" data-op="divide">÷</button>
+      <button class="operator" data-op="multiply">×</button>
+      <button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button><button class="operator" data-op="subtract">−</button>
+      <button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button><button class="operator" data-op="add">+</button>
+      <button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button><button class="equals" data-action="equals">=</button>
+      <button class="zero" data-digit="0">0</button><button data-action="decimal">.</button>
+    </div>
+    <p id="status" class="status">Enter an API Gateway URL in app.js to enable AWS calculations.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

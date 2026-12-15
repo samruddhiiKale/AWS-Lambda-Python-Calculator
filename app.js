@@ -1,5 +1,5 @@
 
-const API_URL = "https://upn9vulvz7.execute-api.ap-south-1.amazonaws.com/calculate";
+const API_URL = "https://upn9vulvz7.execute-api.ap-south-1.amazonaws.com/prod/calculate";
 
 const resultEl = document.getElementById("result");
 const expressionEl = document.getElementById("expression");
